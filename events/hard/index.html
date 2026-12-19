@@ -28,7 +28,7 @@
     <link rel="stylesheet" href="../../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 </head>
 <body class="page-event">
 
@@ -37,27 +37,21 @@
     </div>
 
     <div class="grid-container">
-        <div class="marquee-section marquee-glitch" id="marquee-glitch" aria-hidden="true">
-            <div class="glitch-bg"></div>
-            <div class="glitch-slice glitch-slice--1"></div>
-            <div class="glitch-slice glitch-slice--2"></div>
-            <div class="glitch-scan"></div>
-            <div class="glitch-burst" aria-hidden="true">
-                <div class="glitch-burst-layer glitch-burst--blue-dark"></div>
-                <div class="glitch-burst-layer glitch-burst--blue-light"></div>
-            </div>
-            <div class="glitch-slices-js" id="glitch-slices-js"></div>
-            <div class="marquee-bar-row">
-                <a href="../../" class="marquee-brand logo-link" aria-label="RAVE 2D トップへ">
-                    <img src="../../image/RAVE2D-WORD-SQUARE.png" alt="RAVE 2D" class="marquee-logo-img">
+        <header class="site-header">
+            <div class="site-header-inner">
+                <a href="../../" class="site-logo" aria-label="RAVE 2D トップへ">
+                    <img src="../../image/RAVE2D-WORD-SQUARE.png" alt="RAVE 2D" class="site-logo-img">
                 </a>
-                <nav class="marquee-nav" aria-label="サイトセクション">
-                    <a href="../../#mix-catalog" class="marquee-nav-link" data-hover>CATALOG</a>
-                    <a href="../../#events" class="marquee-nav-link" data-hover>EVENT</a>
-                    <a href="../../rave-wear/" class="marquee-nav-link" data-hover>WEAR</a>
+                <nav class="site-nav" aria-label="サイトセクション">
+                    <a href="../../#about" class="site-nav-link" data-hover>ABOUT</a>
+                    <a href="../../#services" class="site-nav-link" data-hover>SERVICES</a>
+                    <a href="../../#mix-catalog" class="site-nav-link" data-hover>CATALOG</a>
+                    <a href="../../#events" class="site-nav-link" data-hover>EVENT</a>
+                    <a href="../../rave-wear/" class="site-nav-link" data-hover>WEAR</a>
+                    <a href="../../#contact" class="site-nav-link site-nav-link--cta" data-hover>CONTACT</a>
                 </nav>
             </div>
-        </div>
+        </header>
 
         <main class="event-main">
             <h1 class="event-title" data-reveal>RAVE 2D: HARD</h1>
@@ -116,7 +110,7 @@
                     <a href="https://livepocket.jp/e/983mr" class="btn" target="_blank" rel="noopener" data-hover>TICKET(LIVEPOCKET)</a>
                 </div>
 
-                <p class="event-tagline">RAVE 2D is a Tokyo-based DJ mix brand.<br>Capturing the intersection of internet and club.</p>
+                <p class="event-tagline">RAVE 2D is a Tokyo-based DJ mix brand &amp; video production studio.<br>Capturing the intersection of internet and club.</p>
             </div>
 
             <div class="event-back" data-reveal>
@@ -284,19 +278,6 @@
     });
 })();
 
-    /* --- Marquee: 点滅は廃止、色変化はCSSアニメーションで実施 --- */
-    (function () {
-        var slicesContainer = document.getElementById('glitch-slices-js');
-        if (!slicesContainer) return;
-        var sliceCount = 8;
-        var i;
-        for (i = 0; i < sliceCount; i++) {
-            var slice = document.createElement('div');
-            slice.className = 'glitch-slice-js';
-            slice.style.top = (i / sliceCount * 100) + '%';
-            slicesContainer.appendChild(slice);
-        }
-    })();
     </script>
     <script src="/js/pwa.js" defer></script>
 </body>
