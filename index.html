@@ -4,31 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>RAVE 2D</title>
-    <meta name="description" content="Intersection of internet and club. Tokyo-based DJ mix brand.">
+    <meta name="description" content="RAVE 2D — 東京・上野発のDJミックスブランド、DJ撮影・編集専門のプロダクション。">
     <link rel="icon" href="image/RAVE2D-fabicon.svg" type="image/svg+xml">
     <link rel="manifest" href="/manifest.webmanifest">
-    <meta name="theme-color" content="#050505">
+    <meta name="theme-color" content="#ffffff">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="RAVE 2D">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
     <!-- OGP / アイキャッチ（SNSシェア用） -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rave2d.com/">
     <meta property="og:title" content="RAVE 2D">
-    <meta property="og:description" content="Intersection of internet and club. Tokyo-based DJ mix brand.">
+    <meta property="og:description" content="RAVE 2D — 東京・上野発のDJミックスブランド、DJ撮影・編集専門のプロダクション。">
     <meta property="og:image" content="https://rave2d.com/image/RAVE2D-ICON.png">
     <meta property="og:locale" content="ja_JP">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="RAVE 2D">
-    <meta name="twitter:description" content="Intersection of internet and club. Tokyo-based DJ mix brand.">
+    <meta name="twitter:description" content="RAVE 2D — 東京・上野発のDJミックスブランド、DJ撮影・編集専門のプロダクション。">
     <meta name="twitter:image" content="https://rave2d.com/image/RAVE2D-ICON.png">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://www.youtube-nocookie.com">
     <link rel="preconnect" href="https://i.ytimg.com">
 </head>
@@ -39,50 +39,34 @@
     </div>
 
     <div class="grid-container page-home">
-        
-        <div class="marquee-section marquee-glitch" id="marquee-glitch" aria-hidden="true">
-            <div class="glitch-bg"></div>
-            <div class="glitch-slice glitch-slice--1"></div>
-            <div class="glitch-slice glitch-slice--2"></div>
-            <div class="glitch-scan"></div>
-            <!-- 青系ゆっくりブレス（CSSアニメーション） -->
-            <div class="glitch-burst" aria-hidden="true">
-                <div class="glitch-burst-layer glitch-burst--blue-dark"></div>
-                <div class="glitch-burst-layer glitch-burst--blue-light"></div>
-            </div>
-            <div class="glitch-slices-js" id="glitch-slices-js"></div>
-            <div class="marquee-bar-row">
-                <a href="./" class="marquee-brand logo-link" aria-label="RAVE 2D トップへ">
-                    <img src="image/RAVE2D-WORD-SQUARE.png" alt="RAVE 2D" class="marquee-logo-img">
+
+        <header class="site-header">
+            <div class="site-header-inner">
+                <a href="./" class="site-logo" aria-label="RAVE 2D トップへ">
+                    <img src="image/RAVE2D-WORD-SQUARE.png" alt="RAVE 2D" class="site-logo-img">
                 </a>
-                <nav id="nav-menu" class="marquee-nav" role="tablist" aria-label="サイトセクション">
-                    <a href="#mix-catalog" class="marquee-nav-link tab-btn" data-hover role="tab" aria-selected="false">CATALOG</a>
-                    <a href="#events" class="marquee-nav-link tab-btn" data-hover role="tab" aria-selected="false">EVENT</a>
-                    <a href="rave-wear/" class="marquee-nav-link" data-hover>WEAR</a>
+                <nav class="site-nav" aria-label="サイトセクション">
+                    <a href="#about" class="site-nav-link" data-hover>ABOUT</a>
+                    <a href="#services" class="site-nav-link" data-hover>SERVICES</a>
+                    <a href="#mix-catalog" class="site-nav-link" data-hover>CATALOG</a>
+                    <a href="#events" class="site-nav-link" data-hover>EVENT</a>
+                    <a href="rave-wear/" class="site-nav-link" data-hover>WEAR</a>
+                    <a href="#contact" class="site-nav-link site-nav-link--cta" data-hover>CONTACT</a>
                 </nav>
             </div>
-        </div>
+        </header>
 
-        <main class="hero">
-            <div class="hero-inner">
-                <div class="hero-wordmark" data-reveal>
-                    <img src="image/RAVE2D-WHITE.png" alt="" class="hero-wordmark-img" decoding="async">
-                </div>
-                <h1 class="hero-title" data-split>
-                    <span class="line">INTERNET CLUB, <span class="blue-txt">TOKYO</span></span>
-                </h1>
-                <div class="about-video-row">
-                    <section id="about" class="about-section" data-reveal aria-labelledby="about-heading">
-                        <div class="section-label" id="about-heading">ABOUT</div>
-                        <div class="about-inner">
-                            <div class="about-story">
-                                <p class="about-lead">Documenting the sounds and scenes around us.</p>
-                                <p class="about-lead">An archive of the present.</p>
-                                <p class="about-lead">Filmed with the care of cinema.</p>
-                                <p class="about-lead">Made to last beyond the night.</p>
-                            </div>
-                        </div>
-                    </section>
+        <main class="site-main">
+
+            <section class="hero">
+                <div class="hero-inner">
+                    <p class="hero-eyebrow">TOKYO DJ MIX BRAND — VIDEO PRODUCTION</p>
+                    <div class="hero-wordmark" data-reveal>
+                        <img src="image/RAVE2D-WHITE.png" alt="" class="hero-wordmark-img" decoding="async">
+                    </div>
+                    <h1 class="hero-title" data-split>
+                        <span class="line">INTERNET CLUB, <span class="blue-txt">TOKYO</span></span>
+                    </h1>
                     <section class="latest-video-section" data-reveal>
                         <div class="latest-video-label">TODAY'S MIX</div>
                         <div class="latest-video-embed-wrap" id="latest-video-embed-wrap" data-embed-src="https://www.youtube-nocookie.com/embed/Zucuy7bJBHI">
@@ -101,14 +85,69 @@
                         </div>
                     </section>
                 </div>
-            </div>
-            <div class="hero-deco" aria-hidden="true">
-                <span class="deco-word">RAVE</span><span class="deco-word">2D</span><span class="deco-word">TOKYO</span><span class="deco-word">CLUB</span><span class="deco-word">RAVE</span><span class="deco-word">2D</span><span class="deco-word">TOKYO</span><span class="deco-word">CLUB</span><span class="deco-word">RAVE</span><span class="deco-word">2D</span>
-            </div>
-        </main>
+            </section>
 
-        <div class="main-content">
-            <section id="mix-catalog" class="catalog tab-panel" data-reveal role="tabpanel" aria-labelledby="tab-mix-catalog">
+            <section id="about" class="content-section" data-reveal aria-labelledby="about-heading">
+                <div class="content-section-inner">
+                    <div class="eyebrow"><span>( 00 — ABOUT )</span></div>
+                    <h2 class="section-heading" id="about-heading">RAVE 2D</h2>
+                    <p class="about-lead">RAVE 2Dは、東京・上野から始まったDJミックスブランドです。きっかけは、上野に集まっていた若者たちが、仲間のDJを撮影しはじめたこと。遊びの延長で持ち出したカメラが、いつしか現場の熱量をそのまま記録する技術になり、「ブランド」と「プロダクション」ふたつの顔を持つチームへと育ちました。</p>
+                    <p class="about-lead">今では東京を中心に、クラブのフロアから小さな現場まで、様々な場所でDJを撮り続けています。公開しているミックスは単なる記録映像ではなく、現場の空気ごと持ち帰ってもらうための編集を加えたもの。インターネットとクラブの交差点を、ドキュメントし続けています。</p>
+
+                    <div class="about-pillars">
+                        <article class="pillar-card" data-reveal data-stagger="0">
+                            <p class="pillar-kicker">( 01 — BRAND )</p>
+                            <h3 class="pillar-title">RAVE 2D</h3>
+                            <p class="pillar-text">東京のアンダーグラウンドシーンに根ざしたDJミックスを、YouTubeで継続的に公開。インターネットとクラブの交差点を記録するアーカイブです。</p>
+                            <a href="#mix-catalog" class="pillar-link" data-hover>ミックスを見る <span aria-hidden="true">→</span></a>
+                        </article>
+                        <article class="pillar-card" data-reveal data-stagger="1">
+                            <p class="pillar-kicker">( 02 — PRODUCTION )</p>
+                            <h3 class="pillar-title">RAVE 2D STUDIO</h3>
+                            <p class="pillar-text">DJ撮影・編集に特化した制作チームとして、イベント・パーティー・個人のDJセットの撮影から編集まで承ります。マルチカム撮影と、現場の熱量を活かしたカット編集が強みです。</p>
+                            <a href="#services" class="pillar-link" data-hover>サービスを見る <span aria-hidden="true">→</span></a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services" class="content-section" data-reveal aria-labelledby="services-heading">
+                <div class="content-section-inner">
+                    <div class="eyebrow"><span>( 01 — SERVICES )</span></div>
+                    <h2 class="section-heading" id="services-heading">DJ撮影・編集</h2>
+                    <p class="services-intro">DJセット・パーティーの撮影から編集・納品まで、ワンストップで承ります。マルチカム撮影と、楽曲展開に合わせたカット編集が中心です。</p>
+
+                    <div class="service-list">
+                        <div class="service-item" data-reveal data-stagger="0">
+                            <p class="service-n">01</p>
+                            <h3 class="service-title">撮影</h3>
+                            <p class="service-text">マルチカムによるDJ・フロアの同時撮影。標準4K UHD。</p>
+                        </div>
+                        <div class="service-item" data-reveal data-stagger="1">
+                            <p class="service-n">02</p>
+                            <h3 class="service-title">同期・調整</h3>
+                            <p class="service-text">複数カメラの同期、音量・カラーの調整。</p>
+                        </div>
+                        <div class="service-item" data-reveal data-stagger="2">
+                            <p class="service-n">03</p>
+                            <h3 class="service-title">カット編集</h3>
+                            <p class="service-text">楽曲展開や会場の盛り上がりに合わせたカット割り。</p>
+                        </div>
+                        <div class="service-item" data-reveal data-stagger="3">
+                            <p class="service-n">04</p>
+                            <h3 class="service-title">納品</h3>
+                            <p class="service-text">YouTube尺・SNSショート尺など、用途に応じた書き出し。</p>
+                        </div>
+                    </div>
+
+                    <div class="services-cta">
+                        <a href="#contact" class="btn btn--primary" data-hover>お問い合わせ</a>
+                        <p class="services-cta-text">撮影・編集のご相談は、お気軽にご連絡ください。</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="mix-catalog" class="catalog" data-reveal>
                 <div class="section-label">MIX CATALOG</div>
                 <div class="catalog-scroll">
                 <article class="card" data-reveal data-stagger="0">
@@ -356,7 +395,7 @@
                 </div>
             </section>
 
-            <section id="events" class="catalog tab-panel" data-reveal role="tabpanel" aria-labelledby="tab-events">
+            <section id="events" class="catalog" data-reveal>
                 <div class="section-label">EVENT</div>
                 <div class="catalog-scroll">
                 <article class="card" data-reveal data-stagger="0">
@@ -423,7 +462,33 @@
                 </article>
                 </div>
             </section>
-        </div>
+
+            <section id="wear" class="content-section" data-reveal aria-labelledby="wear-heading">
+                <div class="content-section-inner">
+                    <div class="eyebrow"><span>( 03 — WEAR )</span></div>
+                    <h2 class="section-heading" id="wear-heading">RAVE WEAR</h2>
+                    <div class="wear-teaser-row">
+                        <div class="wear-teaser-text">
+                            <p>RAVE 2Dのアパレル・グッズ。ブランドを身につけて、現場へ。</p>
+                        </div>
+                        <a href="rave-wear/" class="btn" data-hover>SHOPを見る <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="content-section" data-reveal aria-labelledby="contact-heading">
+                <div class="content-section-inner">
+                    <div class="eyebrow"><span>( 04 — CONTACT )</span></div>
+                    <h2 class="section-heading" id="contact-heading">CONTACT</h2>
+                    <p class="contact-text">DJ撮影・編集のご依頼、イベント出演や取材のご相談などは、以下よりお気軽にご連絡ください。</p>
+                    <div class="contact-actions">
+                        <a href="mailto:rave2d.info@gmail.com?subject=DJ%E6%92%AE%E5%BD%B1%E3%83%BB%E7%B7%A8%E9%9B%86%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B" class="btn btn--primary" data-hover>rave2d.info@gmail.com に問い合わせる</a>
+                    </div>
+                    <p class="contact-note">お急ぎの場合は <a href="https://x.com/rave2d" target="_blank" rel="noopener">X（Twitter）</a> ・ <a href="https://www.instagram.com/rave_2d/" target="_blank" rel="noopener">Instagram</a> のDMでもご連絡いただけます。</p>
+                </div>
+            </section>
+
+        </main>
 
         <!-- 動画ズームモーダル -->
         <div id="thumbnail-popup" class="video-modal" aria-hidden="true" hidden>
@@ -572,13 +637,13 @@
         window.addEventListener('load', function () { setTimeout(hideLoader, 1200); });
     }
 
-    /* --- 初回表示: ヒーロー・ヘッダーの data-reveal / data-split --- */
+    /* --- 初回表示: ヒーローの data-reveal / data-split --- */
     function revealOnLoad() {
         document.querySelectorAll('.hero [data-reveal], .hero [data-split]').forEach(function (el) {
             el.classList.add('is-visible');
         });
-        /* メインコンテンツ以降はスクロールで表示 */
-        document.querySelectorAll('.main-content [data-reveal]').forEach(function (el) {
+        /* ヒーロー以降はスクロールで表示 */
+        document.querySelectorAll('.site-main > :not(.hero)[data-reveal], .site-main [data-reveal]').forEach(function (el) {
             scrollRevealObserver.observe(el);
         });
     }
@@ -839,84 +904,7 @@
         if (policyPopup && policyPopup.classList.contains('is-open')) closePolicyPopup();
         else closePopup();
     });
-
-    /* --- タブ切り替え: CATALOG / EVENT --- */
-    var tabBtns = document.querySelectorAll('.tab-btn');
-    var tabPanels = document.querySelectorAll('.main-content .tab-panel');
-    var gridContainer = document.querySelector('.grid-container');
-    var tabIds = ['mix-catalog', 'events'];
-
-    function switchTab(targetId) {
-        var id = (targetId && tabIds.indexOf(targetId) >= 0) ? targetId : null;
-        if (gridContainer) gridContainer.classList.toggle('is-tab-active', id !== null);
-        tabPanels.forEach(function (panel) {
-            panel.classList.toggle('is-active', id !== null && panel.id === id);
-            panel.setAttribute('aria-hidden', id === null || panel.id !== id);
-        });
-        tabBtns.forEach(function (btn) {
-            var href = btn.getAttribute('href') || '';
-            var btnId = href.slice(1);
-            btn.classList.toggle('is-active', id !== null && btnId === id);
-            btn.setAttribute('aria-selected', id !== null && btnId === id);
-        });
-        if (history.replaceState) history.replaceState(null, '', id ? '#' + id : window.location.pathname || '');
-    }
-
-    tabBtns.forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-            var href = this.getAttribute('href') || '';
-            var id = href.slice(1);
-            if (tabIds.indexOf(id) >= 0) {
-                e.preventDefault();
-                switchTab(id);
-            }
-        });
-    });
-
-    var logoLink = document.querySelector('.marquee-brand.logo-link');
-    if (logoLink) {
-        logoLink.addEventListener('click', function (e) {
-            var path = window.location.pathname || '';
-            var onIndex = path === '/' || path.endsWith('/') || path.endsWith('/index.html');
-            if (!onIndex) return;
-            e.preventDefault();
-            switchTab(null);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-    }
-
-    function initTabFromHash() {
-        var hash = (location.hash || '').slice(1);
-        if (hash === 'about') {
-            var aboutEl = document.getElementById('about');
-            if (aboutEl) aboutEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            switchTab(null);
-            return;
-        }
-        if (tabIds.indexOf(hash) >= 0) {
-            switchTab(hash);
-        } else {
-            switchTab(null);
-        }
-    }
-    if (document.readyState === 'complete') initTabFromHash();
-    else window.addEventListener('load', initTabFromHash);
-    window.addEventListener('hashchange', initTabFromHash);
 })();
-
-    /* --- Marquee: 点滅は廃止、色変化はCSSアニメーションで実施 --- */
-    (function () {
-        var slicesContainer = document.getElementById('glitch-slices-js');
-        if (!slicesContainer) return;
-        var sliceCount = 8;
-        var i;
-        for (i = 0; i < sliceCount; i++) {
-            var slice = document.createElement('div');
-            slice.className = 'glitch-slice-js';
-            slice.style.top = (i / sliceCount * 100) + '%';
-            slicesContainer.appendChild(slice);
-        }
-    })();
     </script>
 
     <script type="importmap">
